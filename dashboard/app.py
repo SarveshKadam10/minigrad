@@ -195,10 +195,10 @@ if uploaded_file is not None:
 
         max_rows = st.number_input(
             "Maximum rows to use",
-            min_value=100,
-            max_value=max(100, len(df)),
+            min_value=1,
+            max_value=len(df),
             value=min(5000, len(df)),
-            step=100,
+            step=1,
             help=(
                 "MiniGrad is a scalar educational engine. "
                 "Limiting large datasets keeps training practical."
