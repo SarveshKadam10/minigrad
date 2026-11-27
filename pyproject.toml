@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minigrad"
+version = "0.1.0"
+description = "A scalar autograd and neural network engine built from scratch in Python"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["minigrad*"]
