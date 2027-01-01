@@ -500,11 +500,12 @@ The current workflow is:
 
 The playground includes built-in examples so visitors can try MiniGrad without finding their own CSV:
 
-- Two Moons — Classification
-- Synthetic Customer Ads — Classification
-- Quadratic — Regression
+- **Two Moons — Classification** — nonlinear binary classification with two interleaving moon-shaped classes.
+- **Synthetic Customer Ads — Classification** — synthetic customer behavior data for binary classification.
+- **Quadratic — Regression** — a noisy regression problem based on `y = x²`.
+- **Boston Housing — Regression** — 506 observations with 13 input features for predicting median home value.
 
-Users can also upload their own CSV files.
+Users can also upload their own CSV files and run them through the same profiling, preprocessing, training, evaluation, and prediction workflow.
 
 ## Classification
 
